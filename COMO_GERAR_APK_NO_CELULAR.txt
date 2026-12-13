@@ -1,0 +1,16 @@
+COMO GERAR O APK PELO CELULAR (SEM INSTALAR ANDROID STUDIO)
+
+1. Extraia este ZIP no celular.
+2. No navegador, entre em https://github.com e crie uma conta (se ainda não tiver).
+3. Crie um repositório novo. Deixe-o como Private se preferir.
+4. Envie TODOS os arquivos e pastas deste projeto para o repositório, incluindo a pasta oculta .github.
+   Importante: a pasta .github/workflows/build-apk.yml precisa estar exatamente nesse caminho.
+5. Depois do envio, abra a aba Actions do repositório.
+6. Se aparecer uma opção para habilitar workflows, habilite.
+7. Abra “Gerar APK” e toque em “Run workflow” (ou aguarde a compilação iniciada pelo envio).
+8. Quando terminar com marca verde, abra a execução e baixe “Red-Ghost-Menu-APK” em Artifacts.
+9. Extraia o arquivo baixado. Dentro estará app-debug.apk.
+10. Toque no APK para instalar. O Android pode pedir autorização para instalar pelo navegador/gerenciador de arquivos.
+
+Este processo compila o projeto na nuvem. O APK é de teste (debug), não é publicado na Play Store.
+O painel é apenas visual: os botões não alteram o Free Fire nem ativam trapaças.
